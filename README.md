@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,36,49,27,88&height=230&section=header&text=Dheeraj%20C&fontSize=70&fontAlignY=38&desc=Full-Stack%20Architect%20%7C%20AI%2FML%20Engineer%20%7C%20Open-Source%20Contributor&descFontSize=20&descAlignY=62&fontColor=ffffff" width="100%" alt="Dheeraj C Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,36,49,27,88&height=230&section=header&text=Dheeraj%20C&fontSize=70&fontAlignY=38&desc=Full-Stack%20Architect%20%7C%20Low-Level%20Systems%20%7C%20AI%2FML%20Engineer%20%7C%20Open-Source%20Contributor&descFontSize=19&descAlignY=62&fontColor=ffffff" width="100%" alt="Dheeraj C Header"/>
 
   <!-- Typing SVG -->
   <a href="https://github.com/dheerajc8073">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Open-Source+Contributor+%40+SuperClaude+(24,000%2B+%E2%AD%90);Building+Autonomous+AI+Agents+%26+MCP+Infrastructure;Full-Stack+Architect+%7C+Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Docker;Passionate+about+Robust+Systems%2C+CI%2FCD+%26+Open+Source" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Open-Source+Contributor+%40+gbrain+%E2%80%A2+VIctory-NVIDIA+%E2%80%A2+SuperClaude;Low-Level+GPU+Runtimes%2C+Autonomous+AI+Agents+%26+Distributed+Systems;Full-Stack+%26+Systems+Architect+%7C+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B;Passionate+about+High-Performance+Code%2C+CI%2FCD+%26+Open-Source" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -30,18 +30,27 @@
 
 ## 🌟 Featured Open-Source Contributions
 
-I actively contribute to high-impact developer tooling, LLM agent frameworks, and runtime libraries in the global open-source ecosystem.
+I actively contribute to high-impact developer tooling, LLM agent ecosystems, and low-level GPU graphics runtimes in the global open-source community.
 
 <div align="center">
 
-| Project | Stars | Role / PR | Impact & Details | Status |
+| Project | Stars | PR / Issue | Impact & Engineering Summary | Status |
 | :--- | :---: | :--- | :--- | :---: |
-| [**gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10533**](https://github.com/garrytan/gbrain/pull/10533) | Resolved bootstrap managed canonical worktree push refusal (#10508) across agent contracts; accepted by maintainers for main-line integration. | 🔵 **ACCEPTED / CO-AUTHORED** |
-| [**SuperClaude Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) | **23.9k ⭐** | [**PR #584**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/584) | Repaired compose URL (404), resolved OCI runtime bind-mount crash, automated config scaffolding, tagged into release **v4.3.1**. | 🟣 **MERGED** |
-| [**SuperClaude Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) | **23.9k ⭐** | [**PR #585**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/585) | Resolved Windows `UnicodeEncodeError` emoji crash across `install`, `mcp`, and `doctor` commands with stream reconfiguration. | 🟣 **MERGED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10652**](https://github.com/garrytan/gbrain/pull/10652) | Exempted `trust_scan` completion cursor row from the 7-day checkpoint purge (#10650) in TypeScript and Rust storage layers. Accepted by maintainers for small-fix batch landing. | 🔵 **ACCEPTED / CO-AUTHORED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10653**](https://github.com/garrytan/gbrain/pull/10653) | Resolved spurious `unscoped_multi_user_token` warning on single-user brains (#10306) by propagating `serves` in `skillpack scaffold`. Accepted by maintainers for main-line rebuild. | 🔵 **ACCEPTED / CO-AUTHORED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10533**](https://github.com/garrytan/gbrain/pull/10533) | Resolved bootstrap managed canonical worktree push refusal (#10508) across agent contracts. | 🔵 **ACCEPTED / CO-AUTHORED** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 GPU Runtime** | [**PR #1271**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1271) | Engineered Multi-Frame Generation (3X–6X) support on RTX 50 series GPUs (#1233) by dynamically sizing swap chain buffer allocations and Streamline presentation parameters. | 🟣 **MERGED** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 GPU Runtime** | [**PR #1930**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1930) | Fixed indoor milky haze veil (#1395) in dark rooms/night scenes by bounding near-slice ambient air inscattering by surface luminance; verified on RTX 5090, 5070 Ti, and 4070 Ti. | 🟢 **APPROVED** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 GPU Runtime** | [**PR #1926**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1926) | Eliminated tiled light block artifacts (#739) by setting water light compute shaders off by default on 32-lane wave hosts. Benchmarked on RTX 3090. | 🟢 **OPEN / PASS** |
+| [**SuperClaude Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) | **23.9k ⭐** | [**PR #584**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/584) | Fixed Airis gateway compose URL (404), resolved OCI bind-mount crash, automated config scaffolding; tagged into official release **v4.3.1**. | 🟣 **MERGED** |
+| [**SuperClaude Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) | **23.9k ⭐** | [**PR #585**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/585) | Resolved Windows `UnicodeEncodeError` emoji crashes across `install`, `mcp`, and `doctor` commands with stream buffer reconfiguration. | 🟣 **MERGED** |
+| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #371**](https://github.com/Jeffallan/claude-skills/pull/371) | Upgraded and documented baseline metadata for 4 frontend skills to official linting standards. | 🟣 **MERGED** |
+| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #360**](https://github.com/Jeffallan/claude-skills/pull/360) | Standardized multi-product documentation baselines across Go, JavaScript, PHP, and Swift agent skills. | 🟣 **MERGED** |
 | [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #355**](https://github.com/Jeffallan/claude-skills/pull/355) | Upgraded Python agent metadata to `skill-linter 0.5.0` standards with official upstream documentation pins. | 🟣 **MERGED** |
-| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #360**](https://github.com/Jeffallan/claude-skills/pull/360) | Standardized multi-product documentation baselines across Go, JavaScript, PHP, and Swift agent skills. | 🟢 **OPEN** |
-| [**yaml/pyyaml**](https://github.com/yaml/pyyaml) | **3.0k ⭐** | [**PR #1021**](https://github.com/yaml/pyyaml/pull/1021) | Resolved Python 3.11+ empty object serialization `TypeError` in `SafeRepresenter`, authored 7 regression unit tests. | 🟢 **OPEN** |
+| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #372**](https://github.com/Jeffallan/claude-skills/pull/372) | Implemented `playwright-recording-processor` skill (#175) for converting messy raw codegen recordings into hardened production tests. | 🟢 **OPEN / GREEN** |
+| [**yaml/pyyaml**](https://github.com/yaml/pyyaml) | **3.0k ⭐** | [**PR #1021**](https://github.com/yaml/pyyaml/pull/1021) | Resolved Python 3.11+ empty object serialization `TypeError` in `SafeRepresenter` when `__getstate__` returns `None`; authored comprehensive regression tests. | 🟢 **OPEN / TESTED** |
+| [**Deeksha-coder-web/Saarathi**](https://github.com/Deeksha-coder-web/Saarathi) | **Android / Mobility** | [**PR #2**](https://github.com/Deeksha-coder-web/Saarathi/pull/2) | Resolved Google Play Protect sideloading blocks (#1) via release signing configs, ProGuard R8 code shrinking, Gradle 8.7 wrapper, and CI release publishing. | 🟢 **OPEN** |
+| [**reclaimchennai/chennai-monsoon-map**](https://github.com/reclaimchennai/chennai-monsoon-map) | **Civic Data** | [**PR #4**](https://github.com/reclaimchennai/chennai-monsoon-map/pull/4) | Corrected 16 tractor pump pipeline entries against ground-truth OCR telemetry screenshots (#1). | 🟢 **OPEN** |
 
 </div>
 
@@ -84,25 +93,33 @@ I actively contribute to high-impact developer tooling, LLM agent frameworks, an
 
 <div align="center">
 
-### 💻 Languages & Core
+### 💻 Languages & Systems
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### 🚀 Frameworks & Libraries
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+### 🚀 Graphics & Low-Level Architecture
+![DirectX 12](https://img.shields.io/badge/DirectX%2012-D3D12-0078D7?style=for-the-badge&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-Compute%20Shaders-10B981?style=for-the-badge&logoColor=white)
+![NVIDIA DLSS](https://img.shields.io/badge/NVIDIA-DLSS%20%26%20Streamline-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-### 🤖 AI, Agents & Computer Vision
-![YOLOv8](https://img.shields.io/badge/YOLOv8-Computer%20Vision-FF6F00?style=for-the-badge&logoColor=white)
+### 🤖 AI, LLM Agents & Computer Vision
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-Anthropic%20Ecosystem-D97706?style=for-the-badge&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8B5CF6?style=for-the-badge&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Computer%20Vision-FF6F00?style=for-the-badge&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### 🌐 Backend & Frameworks
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black)
 
 ### ☁️ DevOps, Containers & Deployment
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
