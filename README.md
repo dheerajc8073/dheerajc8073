@@ -2,9 +2,9 @@
 
   <!-- Responsive Auto-switching Hero Banner -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=2">
-    <img src="banner.svg?v=2" width="100%" alt="Dheeraj C - Hero Banner">
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=3">
+    <img src="banner.svg?v=3" width="100%" alt="Dheeraj C - Hero Banner">
   </picture>
 
   <br/><br/>
@@ -13,10 +13,10 @@
   <table align="center" width="100%" border="0" style="border-collapse: collapse; margin-top: 10px;">
     <tr>
       <td width="39%" align="center" valign="top" style="border: none; padding: 0 8px 0 0;">
-        <img src="lanyard.svg?v=2" width="100%" alt="Dheeraj C - ID Badge">
+        <img src="lanyard.svg?v=3" width="100%" alt="Dheeraj C - ID Badge">
       </td>
       <td width="59%" align="center" valign="top" style="border: none; padding: 0 0 0 8px;">
-        <img src="stack.svg?v=2" width="100%" alt="Dheeraj C - 3D Tech Orbit System">
+        <img src="stack.svg?v=3" width="100%" alt="Dheeraj C - 3D Tech Orbit System">
       </td>
     </tr>
   </table>
@@ -65,14 +65,17 @@ I actively contribute to high-impact developer tooling, LLM agent ecosystems, an
 
 | Project | Stars / Domain | PR / Issue | Impact & Engineering Summary | Status |
 | :--- | :---: | :--- | :--- | :---: |
-| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10694**](https://github.com/garrytan/gbrain/pull/10694) | Added DeepSeek support to key-aware tier defaults (`PROVIDER_TIER_DEFAULTS`) and readiness detection (#10686), enabling `DEEPSEEK_API_KEY`-only environments to resolve chat & extraction out of the box. | 🟢 **OPEN / PR** |
-| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10652**](https://github.com/garrytan/gbrain/pull/10652) | Exempted `trust_scan` completion cursor row from the 7-day checkpoint purge (#10650) in TypeScript and Rust storage layers. Merged into mainline by Garry Tan (PR #10679). | 🟣 **MERGED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10694**](https://github.com/garrytan/gbrain/pull/10694) | Added DeepSeek support to key-aware tier defaults (`PROVIDER_TIER_DEFAULTS`) and readiness detection (#10686), enabling `DEEPSEEK_API_KEY`-only environments to resolve chat & extraction out of the box. | 🔵 **ACCEPTED / CO-AUTHORED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10652**](https://github.com/garrytan/gbrain/pull/10652) | Exempted `trust_scan` completion cursor row from the 7-day checkpoint purge (#10650) in TypeScript and Rust storage layers. Merged into mainline by Garry Tan (PR #10679). | 🟣 **MERGED / CO-AUTHORED** |
 | [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #1271**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1271) | Engineered Multi-Frame Generation (3X–6X) support on RTX 50 series GPUs (#1233) by dynamically sizing swap chain buffer allocations and Streamline presentation parameters. | 🟣 **MERGED** |
-| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #2894**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2894) | Fixed controller freeze under `CONTROLS=gamepad` with `VICTORY_MNK=1` (#2844) by feeding the stand-in pad with keyboard keys and preserving mouse stick translation without raw device exposure. | 🟢 **OPEN / PR** |
-| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #1930**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1930) | Fixed indoor milky haze veil (#1395) in dark scenes by bounding near-slice ambient air inscattering by surface luminance; verified on RTX 5090, 5070 Ti, and 4070 Ti. | 🟢 **APPROVED** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #1930**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1930) | Fixed indoor milky haze veil (#1395) in dark scenes by bounding near-slice ambient air inscattering by surface luminance; verified on RTX 5090, 5070 Ti, and 4070 Ti. | 🟣 **MERGED** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #1926**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1926) | Eliminated tiled light block artifacts (#739) by setting water light compute shaders off by default on 32-lane wave hosts. Benchmarked on RTX 3090. | 🟣 **MERGED** |
+| [**kirodotdev/KiroCrew**](https://github.com/kirodotdev/KiroCrew) | **5.1k ⭐** | [**PR #44875**](https://github.com/kirodotdev/KiroCrew/pull/44875) | Resolved flaky PID collision test failures (#44579) across persistent agent memory guards by replacing dynamic PID probes with deterministic gateway isolation. | 🟢 **OPEN / READY** |
+| [**kirodotdev/powers**](https://github.com/kirodotdev/powers) | **Agent Powers** | [**PR #231**](https://github.com/kirodotdev/powers/pull/231) | Implemented Google Drive power extension enabling zero-overhead agentic search, document retrieval, and workspace file synchronization without MCP context saturation. | 🟢 **OPEN / PASS** |
+| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #2894**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/2894) | Fixed controller freeze under `CONTROLS=gamepad` with `VICTORY_MNK=1` (#2844) by feeding stand-in pad with keyboard keys and preserving mouse stick translation without raw device exposure. | 🟢 **OPEN / REBASED** |
 | [**SuperClaude Framework**](https://github.com/SuperClaude-Org/SuperClaude_Framework) | **23.9k ⭐** | [**PR #584**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/584) & [**#585**](https://github.com/SuperClaude-Org/SuperClaude_Framework/pull/585) | Fixed Airis gateway compose URL (404), resolved OCI bind-mount crash, and fixed Windows `UnicodeEncodeError` emoji crashes; tagged into official release **v4.3.1**. | 🟣 **MERGED** |
 | [**yaml/pyyaml**](https://github.com/yaml/pyyaml) | **3.0k ⭐** | [**PR #1021**](https://github.com/yaml/pyyaml/pull/1021) | Resolved Python 3.11+ empty object serialization `TypeError` in `SafeRepresenter` when `__getstate__` returns `None`; authored comprehensive regression tests. | 🟢 **OPEN / PASS** |
-| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #372**](https://github.com/Jeffallan/claude-skills/pull/372) | Implemented `playwright-recording-processor` skill (#175) for converting messy raw codegen recordings into hardened production tests. | 🟢 **OPEN / GREEN** |
+| [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #372**](https://github.com/Jeffallan/claude-skills/pull/372) | Implemented `playwright-recording-processor` skill (#175) for converting messy raw codegen recordings into hardened production tests; all 4 CI suites green. | 🟢 **OPEN / GREEN** |
 
 </div>
 
@@ -84,14 +87,15 @@ I actively contribute to high-impact developer tooling, LLM agent ecosystems, an
 
 | Project | Stars / Domain | PR / Issue | Impact Summary | Status |
 | :--- | :---: | :--- | :--- | :---: |
-| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10653**](https://github.com/garrytan/gbrain/pull/10653) | Resolved spurious `unscoped_multi_user_token` warning on single-user brains (#10306) by propagating `serves` in `skillpack scaffold`. | 🔵 **ACCEPTED** |
+| [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10653**](https://github.com/garrytan/gbrain/pull/10653) | Resolved spurious `unscoped_multi_user_token` warning on single-user brains (#10306) by propagating `serves` in `skillpack scaffold`. Accepted for mainline rebuild. | 🔵 **ACCEPTED** |
 | [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10533**](https://github.com/garrytan/gbrain/pull/10533) | Resolved bootstrap managed canonical worktree push refusal (#10508) across agent contracts. | 🔵 **ACCEPTED** |
-| [**trustno1-coder/VIctory-NVIDIA**](https://github.com/trustno1-coder/VIctory-NVIDIA) | **D3D12 Runtime** | [**PR #1926**](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/1926) | Eliminated tiled light block artifacts (#739) by setting water light compute shaders off by default on 32-lane wave hosts. | 🟢 **OPEN** |
 | [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #371**](https://github.com/Jeffallan/claude-skills/pull/371) | Upgraded and documented baseline metadata for 4 frontend skills to official linting standards. | 🟣 **MERGED** |
 | [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #360**](https://github.com/Jeffallan/claude-skills/pull/360) | Standardized multi-product documentation baselines across Go, JavaScript, PHP, and Swift agent skills. | 🟣 **MERGED** |
 | [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #355**](https://github.com/Jeffallan/claude-skills/pull/355) | Upgraded Python agent metadata to `skill-linter 0.5.0` standards with official upstream documentation pins. | 🟣 **MERGED** |
+| [**discord/discord-api-docs**](https://github.com/discord/discord-api-docs) | **API Docs** | [**PR #8751**](https://github.com/discord/discord-api-docs/pull/8751) | Resolved broken internal links and anchor references across developer documentation. | 🟢 **OPEN** |
 | [**Deeksha-coder-web/Saarathi**](https://github.com/Deeksha-coder-web/Saarathi) | **Android** | [**PR #2**](https://github.com/Deeksha-coder-web/Saarathi/pull/2) | Resolved Google Play Protect sideloading blocks (#1) via release signing configs, ProGuard R8 shrinking, and Gradle 8.7. | 🟢 **OPEN** |
 | [**reclaimchennai/chennai-monsoon-map**](https://github.com/reclaimchennai/chennai-monsoon-map) | **Civic Data** | [**PR #4**](https://github.com/reclaimchennai/chennai-monsoon-map/pull/4) | Corrected 16 tractor pump pipeline entries against ground-truth OCR telemetry screenshots (#1). | 🟢 **OPEN** |
+| [**pypa/build**](https://github.com/pypa/build) | **Python Packaging** | [**PR #1312**](https://github.com/pypa/build/pull/1312) | Exposed `build_backend` property on `ProjectBuilder` for external tool introspection. | ⚪ **REVIEWED** |
 
 </div>
 

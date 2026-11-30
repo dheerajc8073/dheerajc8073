@@ -217,7 +217,7 @@
       <text class="orb-font-sans" font-size="11.5" font-weight="700" fill="#34d399">🛡️ Engineering Rigor &amp; Testing</text>
       <g transform="translate(0, 10)">
         <rect width="84" height="17" rx="4" fill="#064e3b" stroke="#059669" stroke-width="0.8" />
-        <text x="7" y="12" class="orb-font-mono" font-size="8.5" fill="#34d399" font-weight="700">14+ Core PRs</text>
+        <text x="7" y="12" class="orb-font-mono" font-size="8.5" fill="#34d399" font-weight="700">16+ Core PRs</text>
 
         <rect x="88" width="70" height="17" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
         <text x="95" y="12" class="orb-font-mono" font-size="8.5" fill="#cbd5e1" font-weight="700">Strict Types</text>

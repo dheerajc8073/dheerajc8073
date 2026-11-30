@@ -184,7 +184,7 @@
   <!-- Bottom Metric Highlights -->
   <g transform="translate(48, 400)">
     <g>
-      <text class="bl-text-mono" font-size="20" font-weight="800" fill="#0f172a">14+</text>
+      <text class="bl-text-mono" font-size="20" font-weight="800" fill="#0f172a">16+</text>
       <text class="bl-text-mono" font-size="11" fill="#64748b" font-weight="600" y="20">CORE PRs MERGED</text>
     </g>
     <g transform="translate(160, 0)">
