@@ -1,30 +1,48 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,36,49,27,88&height=230&section=header&text=Dheeraj%20C&fontSize=70&fontAlignY=38&desc=Full-Stack%20Architect%20%7C%20Low-Level%20Systems%20%7C%20AI%2FML%20Engineer%20%7C%20Open-Source%20Contributor&descFontSize=19&descAlignY=62&fontColor=ffffff" width="100%" alt="Dheeraj C Header"/>
+  <!-- Responsive Auto-switching Hero Banner -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1">
+    <img src="banner.svg?v=1" width="100%" alt="Dheeraj C - Animated Hero Banner">
+  </picture>
 
-  <!-- Typing SVG -->
-  <a href="https://github.com/dheerajc8073">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Open-Source+Contributor+%40+gbrain+%E2%80%A2+VIctory-NVIDIA+%E2%80%A2+SuperClaude;Low-Level+GPU+Runtimes%2C+Autonomous+AI+Agents+%26+Distributed+Systems;Full-Stack+%26+Systems+Architect+%7C+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B;Passionate+about+High-Performance+Code%2C+CI%2FCD+%26+Open-Source" alt="Typing SVG" />
-  </a>
+  <br/><br/>
 
-  <br/>
+  <!-- Swinging Lanyard ID Badge & 3D Tech Orbit System -->
+  <p align="center">
+    <img src="lanyard.svg?v=1" width="38%" alt="Dheeraj C - Swinging Lanyard ID Badge" style="vertical-align: top; max-width: 440px;" />
+    &nbsp;&nbsp;
+    <img src="stack.svg?v=1" width="58%" alt="Dheeraj C - 3D Tech Orbit System" style="vertical-align: top; max-width: 660px;" />
+  </p>
 
   <!-- Quick Badges -->
-  <a href="https://github.com/dheerajc8073">
-    <img src="https://img.shields.io/github/followers/dheerajc8073?style=for-the-badge&logo=github&color=6366F1&labelColor=0f172a" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/dheerajc8073">
-    <img src="https://img.shields.io/badge/Open_Source-Active_Contributor-10B981?style=for-the-badge&logo=git&labelColor=0f172a" alt="Open Source Contributor" />
-  </a>
-  <a href="mailto:dheerajc8073@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&labelColor=0f172a" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/dheerajc8073">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0f172a" alt="LinkedIn" />
-  </a>
+  <p align="center">
+    <a href="https://github.com/dheerajc8073">
+      <img src="https://img.shields.io/github/followers/dheerajc8073?style=for-the-badge&logo=github&color=6366F1&labelColor=0f172a" alt="GitHub Followers" />
+    </a>
+    <a href="https://github.com/dheerajc8073">
+      <img src="https://img.shields.io/badge/Open_Source-Active_Contributor-10B981?style=for-the-badge&logo=git&labelColor=0f172a" alt="Open Source Contributor" />
+    </a>
+    <a href="mailto:dheerajc8073@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&labelColor=0f172a" alt="Email" />
+    </a>
+    <a href="https://linkedin.com/in/dheerajc8073">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0f172a" alt="LinkedIn" />
+    </a>
+  </p>
 
 </div>
+
+---
+
+### ⚡ About Me
+> **Full-Stack & Systems Architect | Low-Level GPU Runtime Engineer | Autonomous AI Agents**  
+> Engineering mission-critical agentic architectures, low-level graphics runtimes, and high-performance open-source tools with precision and zero overhead.
+
+- 🤖 **Current Focus:** Multi-Frame Generation on RTX 50 series, tier-aware AI Agent runtime protocols, and storage persistence layers.
+- 🚀 **Core Tooling:** `Rust`, `C++`, `DirectX 12 (D3D12)`, `Python`, `TypeScript`, `Docker`, and `GitHub Actions CI/CD`.
+- 💬 **Ask Me About:** D3D12 swapchains, compute shader optimizations, autonomous agent swarms, and high-throughput backend services.
 
 ---
 
@@ -54,6 +72,18 @@ I actively contribute to high-impact developer tooling, LLM agent ecosystems, an
 | [**Deeksha-coder-web/Saarathi**](https://github.com/Deeksha-coder-web/Saarathi) | **Android / Mobility** | [**PR #2**](https://github.com/Deeksha-coder-web/Saarathi/pull/2) | Resolved Google Play Protect sideloading blocks (#1) via release signing configs, ProGuard R8 code shrinking, Gradle 8.7 wrapper, and CI release publishing. | 🟢 **OPEN** |
 | [**reclaimchennai/chennai-monsoon-map**](https://github.com/reclaimchennai/chennai-monsoon-map) | **Civic Data** | [**PR #4**](https://github.com/reclaimchennai/chennai-monsoon-map/pull/4) | Corrected 16 tractor pump pipeline entries against ground-truth OCR telemetry screenshots (#1). | 🟢 **OPEN** |
 
+</div>
+
+---
+
+## 🐍 Real-Time Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dheerajc8073/dheerajc8073/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dheerajc8073/dheerajc8073/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/dheerajc8073/dheerajc8073/output/github-contribution-grid-snake.svg" alt="Contribution Snake Activity" width="100%">
+  </picture>
 </div>
 
 ---

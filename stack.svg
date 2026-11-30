@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="100%" height="100%">
+  <defs>
+    <!-- Background & Glowing Gradients -->
+    <linearGradient id="orb-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#070c18" />
+    </linearGradient>
+
+    <linearGradient id="orb-core-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <linearGradient id="orb-sat-rust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+
+    <linearGradient id="orb-sat-gpu" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <linearGradient id="orb-sat-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <linearGradient id="orb-sat-py" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="orb-glow-core" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="orb-glow-sat" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      <![CDATA[
+        @keyframes orbRotateClockwise {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+
+        @keyframes orbCounterRotate {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(-360deg); }
+        }
+
+        @keyframes orbPulseCore {
+          0%, 100% { transform: scale(1); opacity: 0.95; }
+          50% { transform: scale(1.08); opacity: 1; }
+        }
+
+        .orb-ring1 {
+          transform-origin: 190px 190px;
+          animation: orbRotateClockwise 16s linear infinite;
+        }
+        .orb-ring2 {
+          transform-origin: 190px 190px;
+          animation: orbRotateClockwise 26s linear infinite reverse;
+        }
+        .orb-ring3 {
+          transform-origin: 190px 190px;
+          animation: orbRotateClockwise 36s linear infinite;
+        }
+
+        .orb-counter1 {
+          transform-origin: center;
+          animation: orbCounterRotate 16s linear infinite;
+        }
+        .orb-counter2 {
+          transform-origin: center;
+          animation: orbRotateClockwise 26s linear infinite;
+        }
+        .orb-counter3 {
+          transform-origin: center;
+          animation: orbCounterRotate 36s linear infinite;
+        }
+
+        .orb-pulse {
+          transform-origin: 190px 190px;
+          animation: orbPulseCore 4s ease-in-out infinite;
+        }
+
+        .orb-font-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+        .orb-font-mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+      ]]>
+    </style>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="680" height="380" rx="16" fill="url(#orb-card-bg)" stroke="#1e293b" stroke-width="1" />
+
+  <!-- ================= LEFT: 3D TECH ORBIT SYSTEM ================= -->
+  <!-- Ambient Orbit Glow -->
+  <circle cx="190" cy="190" r="140" fill="#38bdf8" opacity="0.04" />
+  <circle cx="190" cy="190" r="80" fill="#818cf8" opacity="0.06" />
+
+  <!-- Orbit Path Lines (Dashed Concentric Rings) -->
+  <circle cx="190" cy="190" r="68" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="5,6" stroke-opacity="0.6" />
+  <circle cx="190" cy="190" r="114" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="6,7" stroke-opacity="0.5" />
+  <circle cx="190" cy="190" r="156" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="7,8" stroke-opacity="0.4" />
+
+  <!-- INNER ORBIT (Radius 68, 16s loop) -->
+  <g class="orb-ring1">
+    <!-- Satellite 1: Rust -->
+    <g transform="translate(190, 122)">
+      <g class="orb-counter1">
+        <circle cx="0" cy="0" r="17" fill="#18131d" stroke="#f97316" stroke-width="1.8" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="10" font-weight="800" fill="#f97316">Rust</text>
+      </g>
+    </g>
+    <!-- Satellite 2: C++ (180 deg offset) -->
+    <g transform="translate(190, 258)">
+      <g class="orb-counter1">
+        <circle cx="0" cy="0" r="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="9.5" font-weight="800" fill="#38bdf8">C++</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- MIDDLE ORBIT (Radius 114, 26s loop) -->
+  <g class="orb-ring2">
+    <!-- Satellite 3: D3D12 / GPU -->
+    <g transform="translate(76, 190)">
+      <g class="orb-counter2">
+        <rect x="-24" y="-14" width="48" height="28" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="9.5" font-weight="800" fill="#34d399">D3D12</text>
+      </g>
+    </g>
+    <!-- Satellite 4: Python (180 deg offset) -->
+    <g transform="translate(304, 190)">
+      <g class="orb-counter2">
+        <circle cx="0" cy="0" r="17" fill="#0f172a" stroke="#fbbf24" stroke-width="1.6" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="9.5" font-weight="800" fill="#fbbf24">Py</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- OUTER ORBIT (Radius 156, 36s loop) -->
+  <g class="orb-ring3">
+    <!-- Satellite 5: Agentic AI -->
+    <g transform="translate(190, 34)">
+      <g class="orb-counter3">
+        <rect x="-30" y="-13" width="60" height="26" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1.5" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="9" font-weight="800" fill="#c084fc">AGENTS</text>
+      </g>
+    </g>
+    <!-- Satellite 6: TypeScript (180 deg offset) -->
+    <g transform="translate(190, 346)">
+      <g class="orb-counter3">
+        <rect x="-18" y="-13" width="36" height="26" rx="7" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5" filter="url(#orb-glow-sat)" />
+        <text y="4" text-anchor="middle" class="orb-font-mono" font-size="10" font-weight="800" fill="#38bdf8">TS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Glowing Central Core (Primary Specialty) -->
+  <g class="orb-pulse">
+    <circle cx="190" cy="190" r="34" fill="url(#orb-core-grad)" filter="url(#orb-glow-core)" />
+    <circle cx="190" cy="190" r="28" fill="#0a0f1d" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="190" y="186" text-anchor="middle" class="orb-font-sans" font-size="10" font-weight="900" fill="#f8fafc">SYSTEMS</text>
+    <text x="190" y="199" text-anchor="middle" class="orb-font-mono" font-size="8.5" font-weight="700" fill="#38bdf8">&amp; AI CORE</text>
+  </g>
+
+  <!-- ================= RIGHT: CAPABILITY MATRIX ================= -->
+  <g transform="translate(376, 26)">
+    <!-- Header -->
+    <g transform="translate(0, 16)">
+      <circle cx="6" cy="6" r="4.5" fill="#38bdf8" />
+      <text x="18" y="10" class="orb-font-sans" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.5">CAPABILITY MATRIX</text>
+      <text x="210" y="10" class="orb-font-mono" font-size="10.5" fill="#64748b">SYS::ACTIVE</text>
+    </g>
+
+    <line x1="0" y1="36" x2="280" y2="36" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Pillar 1: GPU & Low-Level Graphics -->
+    <g transform="translate(0, 52)">
+      <text class="orb-font-sans" font-size="12" font-weight="700" fill="#38bdf8">⚡ Low-Level GPU &amp; Systems Runtime</text>
+      <g transform="translate(0, 12)">
+        <rect width="52" height="18" rx="4" fill="#064e3b" stroke="#059669" stroke-width="0.8" />
+        <text x="8" y="13" class="orb-font-mono" font-size="9" fill="#34d399" font-weight="700">D3D12</text>
+
+        <rect x="58" width="46" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="66" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">Rust</text>
+
+        <rect x="110" width="42" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="118" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">C++</text>
+
+        <rect x="158" width="80" height="18" rx="4" fill="#1e1b4b" stroke="#6366f1" stroke-width="0.8" />
+        <text x="166" y="13" class="orb-font-mono" font-size="9" fill="#c084fc" font-weight="700">FrameGen 6X</text>
+      </g>
+      <text y="46" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        Streamline multi-frame generation, swapchain sizing,
+      </text>
+      <text y="60" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        and compute shader optimization on RTX 50 series.
+      </text>
+    </g>
+
+    <!-- Pillar 2: Autonomous AI Agents & Cloud Orchestration -->
+    <g transform="translate(0, 140)">
+      <text class="orb-font-sans" font-size="12" font-weight="700" fill="#a78bfa">🤖 Autonomous Agents &amp; Distributed LLMs</text>
+      <g transform="translate(0, 12)">
+        <rect width="60" height="18" rx="4" fill="#2e1065" stroke="#7c3aed" stroke-width="0.8" />
+        <text x="8" y="13" class="orb-font-mono" font-size="9" fill="#c084fc" font-weight="700">gbrain</text>
+
+        <rect x="66" width="88" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="74" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">Agent Swarms</text>
+
+        <rect x="160" width="56" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="168" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">Python</text>
+      </g>
+      <text y="46" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        Multi-agent protocols, tier-aware readiness engines,
+      </text>
+      <text y="60" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        and persistent checkpoint storage layers.
+      </text>
+    </g>
+
+    <!-- Pillar 3: Quality, Verification & Open-Source Metrics -->
+    <g transform="translate(0, 228)">
+      <text class="orb-font-sans" font-size="12" font-weight="700" fill="#34d399">🛡️ Engineering Rigor &amp; Verification</text>
+      <g transform="translate(0, 12)">
+        <rect width="90" height="18" rx="4" fill="#064e3b" stroke="#059669" stroke-width="0.8" />
+        <text x="8" y="13" class="orb-font-mono" font-size="9" fill="#34d399" font-weight="700">14+ Core PRs</text>
+
+        <rect x="96" width="76" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="104" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">Strict Types</text>
+
+        <rect x="178" width="68" height="18" rx="4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+        <text x="186" y="13" class="orb-font-mono" font-size="9" fill="#cbd5e1" font-weight="700">CI Tests</text>
+      </g>
+      <text y="46" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        Zero-regression testing across upstream pyyaml,
+      </text>
+      <text y="60" class="orb-font-sans" font-size="10.5" fill="#94a3b8">
+        SuperClaude v4.3.1 releases, and production CLI tools.
+      </text>
+    </g>
+  </g>
+</svg>
