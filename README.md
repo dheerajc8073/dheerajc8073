@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- 3D Face Hologram Hero Banner -->
-  <img src="hologram-hero.jpg?v=1" width="100%" alt="Dheeraj C - 3D Face Hologram Hero">
+  <!-- Live 3D Face Hologram Hero Banner -->
+  <img src="hologram-hero.gif?v=1" width="100%" alt="Dheeraj C - Live 3D Face Hologram">
 
   <!-- Sleek Quick Badges -->
   <p align="center" style="margin-top: 18px;">
