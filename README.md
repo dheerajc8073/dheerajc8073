@@ -1,25 +1,7 @@
 <div align="center">
 
-  <!-- Responsive Auto-switching Hero Banner -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=3">
-    <img src="banner.svg?v=3" width="100%" alt="Dheeraj C - Hero Banner">
-  </picture>
-
-  <br/><br/>
-
-  <!-- Symmetrically Aligned Lanyard ID Badge & 3D Tech Orbit -->
-  <table align="center" width="100%" border="0" style="border-collapse: collapse; margin-top: 10px;">
-    <tr>
-      <td width="39%" align="center" valign="top" style="border: none; padding: 0 8px 0 0;">
-        <img src="lanyard.svg?v=3" width="100%" alt="Dheeraj C - ID Badge">
-      </td>
-      <td width="59%" align="center" valign="top" style="border: none; padding: 0 0 0 8px;">
-        <img src="stack.svg?v=3" width="100%" alt="Dheeraj C - 3D Tech Orbit System">
-      </td>
-    </tr>
-  </table>
+  <!-- 3D Face Hologram Hero Banner -->
+  <img src="hologram-hero.jpg?v=1" width="100%" alt="Dheeraj C - 3D Face Hologram Hero">
 
   <!-- Sleek Quick Badges -->
   <p align="center" style="margin-top: 18px;">
