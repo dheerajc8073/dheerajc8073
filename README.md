@@ -62,13 +62,19 @@ I actively contribute to high-impact developer tooling, LLM agent ecosystems, an
 </div>
 
 <details>
-<summary><b>📂 View More Upstream Contributions (9 Additional PRs)</b></summary>
+<summary><b>📂 View More Upstream Contributions (Verified Merged &amp; Active PRs)</b></summary>
 <br/>
 
 <div align="center">
 
 | Project | Stars / Domain | PR / Issue | Impact Summary | Status |
 | :--- | :---: | :--- | :--- | :---: |
+| [**betterlib/hono-feed**](https://github.com/betterlib/hono-feed) | **RSS / Atom / JSON** | [**PR #240**](https://github.com/betterlib/hono-feed/pull/240), [**#241**](https://github.com/betterlib/hono-feed/pull/241), [**#242**](https://github.com/betterlib/hono-feed/pull/242), [**#243**](https://github.com/betterlib/hono-feed/pull/243) | Implemented Podcasting 2.0 `podcast:txt`, `podcast:transcript` (`language`/`rel`), `podcast:soundbite`, and fixed PR labeler checkbox matching with unit tests. | 🟣 **MERGED** |
+| [**s3ntin3l8/runway-ai-usage-tracker**](https://github.com/s3ntin3l8/runway-ai-usage-tracker) | **AI Telemetry** | [**PR #1740**](https://github.com/s3ntin3l8/runway-ai-usage-tracker/pull/1740), [**#1741**](https://github.com/s3ntin3l8/runway-ai-usage-tracker/pull/1741), [**#1742**](https://github.com/s3ntin3l8/runway-ai-usage-tracker/pull/1742), [**#1743**](https://github.com/s3ntin3l8/runway-ai-usage-tracker/pull/1743) | Hardened constant-time admin key/signature comparison, rate-limited failed `X-Admin-Key` attempts, escaped chart tooltip names, and reset pagination on filter changes. | 🟣 **MERGED** |
+| [**Bash-Entertainment/bash-fighter**](https://github.com/Bash-Entertainment/bash-fighter) | **Multiplayer Game** | [**PR #302**](https://github.com/Bash-Entertainment/bash-fighter/pull/302), [**#320**](https://github.com/Bash-Entertainment/bash-fighter/pull/320) | Evicted expired entries from server rate-limiter map and hardened content validation against off-platform spawns and unknown move IDs. | 🟣 **MERGED** |
+| [**aniketatgithub/oncall-skills**](https://github.com/aniketatgithub/oncall-skills) | **SRE / Kubernetes** | [**PR #216**](https://github.com/aniketatgithub/oncall-skills/pull/216) | Added `node-name-pinning` change-safety risk rule and regression tests. | 🟣 **MERGED** |
+| [**esploro-group/autoxgb**](https://github.com/esploro-group/autoxgb) | **AutoML / Quant** | [**PR #220**](https://github.com/esploro-group/autoxgb/pull/220), [**#499**](https://github.com/esploro-group/autoxgb/pull/499) | Rejected non-finite `TemporalMetrics` values and empty/crossed prediction interval bounds. | 🟣 **MERGED** |
+| [**SuperFlag Framework**](https://github.com/SuperClaude-Org/SuperFlag_Framework) | **AI Tooling** | [**PR #2**](https://github.com/SuperClaude-Org/SuperFlag_Framework/pull/2) | Standardized POSIX Claude hook command invocation to use `python3`. | 🟣 **MERGED** |
 | [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10653**](https://github.com/garrytan/gbrain/pull/10653) | Resolved spurious `unscoped_multi_user_token` warning on single-user brains (#10306) by propagating `serves` in `skillpack scaffold`. Accepted for mainline rebuild. | 🔵 **ACCEPTED** |
 | [**garrytan/gbrain**](https://github.com/garrytan/gbrain) | **33.6k ⭐** | [**PR #10533**](https://github.com/garrytan/gbrain/pull/10533) | Resolved bootstrap managed canonical worktree push refusal (#10508) across agent contracts. | 🔵 **ACCEPTED** |
 | [**claude-skills**](https://github.com/Jeffallan/claude-skills) | **12.5k ⭐** | [**PR #371**](https://github.com/Jeffallan/claude-skills/pull/371) | Upgraded and documented baseline metadata for 4 frontend skills to official linting standards. | 🟣 **MERGED** |
@@ -132,8 +138,13 @@ I actively contribute to high-impact developer tooling, LLM agent ecosystems, an
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :---: | :---: |
-| [**Snake Detection System**](https://github.com/dheerajc8073/snake-detections-) | Real-time AI wildlife safety & snake classification via webcam, image, and video feeds. | `YOLOv8` `FastAPI` `TypeScript` | [**Explore Repo →**](https://github.com/dheerajc8073/snake-detections-) |
-| [**PhishGuard Security Engine**](https://github.com/dheerajc8073/phishguard-backend) | Automated phishing threat detection, URL analysis, and cybersecurity mitigation API. | `Python` `REST API` `ML Classifiers` | [**Explore Repo →**](https://github.com/dheerajc8073/phishguard-backend) |
+| [**llmgate**](https://github.com/dheerajc8073/llmgate) | Drop-in OpenAI-compatible AI firewall proxy, 40-probe red-teaming arena, hallucination/groundedness CI gate, and live React dashboard. | `Python` `FastAPI` `React` `TypeScript` | [**Explore Repo →**](https://github.com/dheerajc8073/llmgate) |
+| [**NAMMA BUS LIVE**](https://github.com/dheerajc8073/nammabuslive) | Independent Bengaluru public transit map with live BMTC telemetry deltas, 3D WebGL buses, and multimodal journey exploration. | `JavaScript` `MapLibre` `Three.js` | [**Explore Repo →**](https://github.com/dheerajc8073/nammabuslive) |
+| [**AgroConnect**](https://github.com/dheerajc8073/agroconnect) | Smart farming platform with live AGMARKNET mandi prices, 7-day crop forecasts, P2P marketplace, and multilingual voice/chat assistant. | `React` `TypeScript` `Express` `Gemini` | [**Explore Repo →**](https://github.com/dheerajc8073/agroconnect) |
+| [**Snake Detection System**](https://github.com/dheerajc8073/snake-detections-) | Real-time AI wildlife safety & snake classification via webcam, image, and video feeds with SQLite history and alerts. | `YOLOv8` `FastAPI` `SQLite` `JavaScript` | [**Explore Repo →**](https://github.com/dheerajc8073/snake-detections-) |
+| [**Snake Detection Backend**](https://github.com/dheerajc8073/snake-backend) | Standalone FastAPI YOLOv8 inference service for bounded image and sampled video snake detection. | `FastAPI` `YOLOv8` `Pillow` `OpenCV` | [**Explore Repo →**](https://github.com/dheerajc8073/snake-backend) |
+| [**PhishGuard Security Engine**](https://github.com/dheerajc8073/phishguard-backend) | Automated phishing URL risk-scoring API combining XGBoost heuristics, Google Safe Browsing, and TLS/SSRF-safe SSL checks. | `Python` `Flask` `XGBoost` `REST API` | [**Explore Repo →**](https://github.com/dheerajc8073/phishguard-backend) |
+| [**Flying Roadster**](https://github.com/dheerajc8073/roadster-game) | Three.js 3D night-ramp stunt browser game with energy rings, flips, thruster fuel management, and multi-mode scoring physics. | `JavaScript` `Three.js` `WebGL` | [**Explore Repo →**](https://github.com/dheerajc8073/roadster-game) |
 
 </div>
 
